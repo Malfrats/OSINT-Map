@@ -58,6 +58,11 @@
                     "type": "url"
                 },
                 {
+                    "name": "\ud83c\udf0d Dark Radar",
+                    "url": "https://investigation.darkradar.com/investigate",
+                    "type": "url"
+                },
+                {
                     "name": "\ud83d\udcb5\ud83c\udf0d Lampyre.io",
                     "url": "https://lampyre.io",
                     "type": "url"
