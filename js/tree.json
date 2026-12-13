@@ -1534,6 +1534,11 @@
                     "type": "url"
                 },
                 {
+                    "name": "\ud83c\udf0d\ud83e\ude99 UserSearch",
+                    "url": "https://usersearch.com/",
+                    "type": "url"
+                },
+                {
                     "name": "\ud83c\udf0d WhatsMyName",
                     "url": "https://whatsmyname.app",
                     "type": "url"
