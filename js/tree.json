@@ -98,6 +98,11 @@
                     "name": "\ud83c\udf0d OSINT Industries",
                     "url": "https://osint.industries",
                     "type": "url"
+                },
+                {
+                    "name": "\ud83c\udf0d VantaPrism Cybercrime Intelligence",
+                    "url": "https://vantaprism.io/threat-report",
+                    "type": "url"
                 }
             ],
             "type": "folder"
