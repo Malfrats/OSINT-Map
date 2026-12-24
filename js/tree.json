@@ -37,6 +37,11 @@
                     "type": "url"
                 },
                 {
+                    "name": "\ud83c\udf0d Nanexplorer",
+                    "url": "https://nanexplorer.com/nano",
+                    "type": "url"
+                },
+                {
                     "name": "\ud83c\udf0d WalletExplorer",
                     "url": "https://www.walletexplorer.com",
                     "type": "url"
