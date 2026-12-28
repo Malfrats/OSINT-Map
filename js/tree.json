@@ -325,6 +325,11 @@
                     "type": "folder"
                 },
                 {
+                    "name": "\ud83c\udf0d ShadowFinder Web",
+                    "url": "https://kluter.github.io/ShadowFinder-Web/",
+                    "type": "url"
+                },
+                {
                     "name": "Street View",
                     "children": [
                         {
@@ -334,6 +339,11 @@
                         }
                     ],
                     "type": "folder"
+                },
+                {
+                    "name": "\ud83c\udf0d TracePoint",
+                    "url": "https://kluter.github.io/TracePoint/",
+                    "type": "url"
                 }
             ],
             "type": "folder"
@@ -492,6 +502,11 @@
                         {
                             "name": "\ud83c\udf0d Photoshop Online",
                             "url": "https://www.photopea.com",
+                            "type": "url"
+                        },
+                        {
+                            "name": "\ud83c\udf0d SiliconAperture",
+                            "url": "https://kluter.github.io/SiliconAperture/",
                             "type": "url"
                         }
                     ],
